@@ -1,4 +1,99 @@
-All the log of changes on the project/repository, it will be updated first on the CHANGELOG.md at the root of the repository
+All the log of changes on the project/repository
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
+
+## 2022-01-03
+### Added
+- A license (GPL-3.0 License)
+- CHANGELOG.md standard
+- Documented the file structure
+
+## 2022-01-02
+### Added
+- Header and footer links are now `button-like` (modification/improvement needed), providing easier touchability on smartphones
+
+## 2021-12-28
+### Added
+- `cli pwa` to the README.md
+
+## 2021-12-27
+### Added
+- The scroll behaviour is now `smooth`
+- Added `skip-navigation` accessibility element, mainly because of [this video](https://www.youtube.com/watch?v=jDDaOFr9nqQ).
+
+## 2021-12-26
+### Added
+- Splash screens generation
+  - And added to the `manifest.json`
+- Implement the possibility of using `public_url` without the domain
+- Proper PWA path cosntants
+- Vastly improve `manifest.json`
+  - Added `orientation` in `portrait-primary`
+  - Added some related `categories`
+  - Added `shortcuts`
+  - Add `iarc_rating_id`, not requested, using the sample one
+- Implement screenshot system for PWA
+- Create a `create_dir`
+- Vastly improve `serviceWorker`
+  - Add Background sync (with queue)
+  - Add Periodic sync
+  - Add offline work
+
+### Achieved
+- Got a `240` score on https://pwabuilder.com
+
+### Modified
+- All icons now have an `any maskable` `purpose`
+- Fully implement web `related_applications`
+- Now `minify_pre` also removes HTML comments `<!-- -->`
+- Now `minify_pre` also removes single-line comments `//`
+- Implement the `create_dir`
+
+### Fixed
+- Fixed chrome scrollbar `background-color`
+- Use proper `categories` in `manifest.json`
+
+## 2021-12-25
+### Added
+- `<img>` component now loads the dimensions onto the img
+- `serviceWorker` is now implemented caching all pages
+- Create a `serviceWorker` action and add it to the `cli build`
+- Styles and scripts dir constants
+- Refactor title to a function global `get_page_title`
+- Service worker totally functional on production
+- Create a `create` helper function
+  - Implement `cli component` action
+  - Implement `cli action` action
+- Create and implement manifest generation
+  - icons and custom splash screen left
+  - Create `cli pwa` action
+- Create `pwa` component for meta tags
+- Ignore folder on the repository, for local files of the project
+- Implement `img_resize` following PHP's documentation
+- Generate PWA icons
+  - There's now a PWA icon constant
+- Added `apple-touch-icon`
+- Tested on production PWA is now FULLY FUNCTIONAL!!!
+
+### Modified
+- Contact `<img>` loaded directly
+- Move `IGNORE_FILES` to constants file
+- Use styles and scripts constants
+- Return the component name if doesn't exist while importing it
+- Update manifest name extension, and use the constant instead of a hardcoded string
+- Made adjustments to icons manifest generation and JSON encoding. ICONS FINALLY WORKING PROPERLY!!
+- Modify the manifest and theme color
+
+### Fixed
+- `path_join` didn't take into account dirs ending or starting with a `/`
+- Incorrect `log` usage, meant `logging`
+
+## 2021-12-24
+### Modified
+- `lastmod` on sitemap, with full modification datetime
+
+### Fixed
+- Scrollbar color
 
 ## 2021-12-23
 ### Added
