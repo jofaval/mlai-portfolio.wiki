@@ -2,6 +2,24 @@ All the log of changes on the project/repository
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## 2022-01-08
+### Added
+- Shortcut for `path_join` it is called `j`
+- Link component now can have an ID
+- Title to pages
+  - Contact
+  - Projects
+- Now you can use different logging files in `logging`
+- Implemented error log file
+- Implement action usage by similarity, only if the input action was not close enough (exact match)
+- Create an `assets` system to globally add and retrieve the `assets` (styles and scripts, at the moment)
+
+### Modified
+- `localhost` will be ignored when forcing the `HTTPS` protocol
+
+### News
+- Implemented pending features and improvements that were procrastinated for longer than necessary
+
 ## 2022-01-03
 ### Added
 - A license (GPL-3.0 License)
