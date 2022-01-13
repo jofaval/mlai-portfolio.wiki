@@ -2,6 +2,22 @@ All the log of changes on the project/repository
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## 2022-01-13
+### Added
+- Created a server to `serve` the production build files while also starting the observer (Bob The Builder)
+
+### Modified
+- Refactor choice into constants to have a better control of the build system
+- Refacor constants into separate files
+
+## 2022-01-12
+### Added
+- Created Bob the Builder as an observer in the `public/` directory
+
+### Modified
+- Changed the shell markup lang to it's propery lang
+- Move all the utilities to a `tools/` folder
+
 ## 2022-01-08
 ### Added
 - Shortcut for `path_join` it is called `j`
@@ -13,9 +29,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Implemented error log file
 - Implement action usage by similarity, only if the input action was not close enough (exact match)
 - Create an `assets` system to globally add and retrieve the `assets` (styles and scripts, at the moment)
+- Assets can now be added in array, and checked as such
 
 ### Modified
 - `localhost` will be ignored when forcing the `HTTPS` protocol
+- Assets retrieval will now remove the extension from each asset, on the `get` and on the `set`
+- Refactor styles so it now uses the `Assests::add_style()` functionality
 
 ### News
 - Implemented pending features and improvements that were procrastinated for longer than necessary
